@@ -1,0 +1,79 @@
+# ==========================
+# Jenkins Pipeline Engine (필수)
+# ==========================
+workflow-aggregator
+pipeline-model-definition
+
+# ==========================
+# Git (checkout / push)
+# ==========================
+git
+git-client
+
+# ==========================
+# Credentials
+# ==========================
+credentials
+credentials-binding
+ssh-credentials
+ssh-agent
+
+# ==========================
+# Docker build / push
+# ==========================
+docker-workflow
+
+# ==========================
+# AWS (ECR auth)
+# ==========================
+pipeline-aws
+aws-credentials
+
+# ==========================
+# GitOps (deployment.yaml 수정)
+# ==========================
+pipeline-utility-steps
+
+# ==========================
+# Notifications
+# ==========================
+slack
+
+# ==========================
+# Stability / Logging
+# ==========================
+timestamper
+build-timeout
+
+# =========================================================
+# Jenkins Suggested Plugins (안정화 포함)
+# =========================================================
+
+# UI / UX
+blueocean
+antisamy-markup-formatter
+
+# Authentication / Authorization
+matrix-auth
+pam-auth
+ldap
+
+# Notifications (메일)
+mailer
+email-ext
+
+# Build tools (Suggested)
+gradle
+ant
+nodejs
+
+# Test / Report
+junit
+
+# Workspace / Maintenance
+ws-cleanup
+resource-disposer
+
+# SCM UI helper (Suggested 일부)
+github
+github-api
